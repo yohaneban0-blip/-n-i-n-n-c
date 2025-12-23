@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mau_nen">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="30dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tieu_de_dang_ky"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/color_chinh"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tạo tài khoản mới"
+                android:textSize="14sp"
+                android:textColor="@color/mau_chu_nhat"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Form đăng ký -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ho_ten"
+            android:textSize="14sp"
+            android:textColor="@color/mau_chu"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/nhap_ho_ten"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="@string/nhap_ho_ten"
+            android:inputType="textPersonName"
+            android:background="@drawable/vien_bo_tron"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/email"
+            android:textSize="14sp"
+            android:textColor="@color/mau_chu"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/nhap_email_dang_ky"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="@string/nhap_email"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/vien_bo_tron"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/so_dien_thoai"
+            android:textSize="14sp"
+            android:textColor="@color/mau_chu"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/nhap_so_dien_thoai"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="@string/nhap_so_dien_thoai"
+            android:inputType="phone"
+            android:background="@drawable/vien_bo_tron"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/mat_khau"
+            android:textSize="14sp"
+            android:textColor="@color/mau_chu"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/nhap_mat_khau_dang_ky"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="@string/nhap_mat_khau"
+            android:inputType="textPassword"
+            android:background="@drawable/vien_bo_tron"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nhập lại mật khẩu"
+            android:textSize="14sp"
+            android:textColor="@color/mau_chu"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/nhap_lai_mat_khau"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="@string/nhap_lai_mat_khau"
+            android:inputType="textPassword"
+            android:background="@drawable/vien_bo_tron"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Nút đăng ký -->
+        <Button
+            android:id="@+id/nut_dang_ky"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/nut_dang_ky"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:background="@drawable/nut_bam"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Chuyển sang đăng nhập -->
+        <TextView
+            android:id="@+id/nut_chuyen_dang_nhap"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/nut_da_co_tai_khoan"
+            android:textColor="@color/mau_chu_nhat"
+            android:textSize="14sp"
+            android:layout_gravity="center"
+            android:padding="8dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

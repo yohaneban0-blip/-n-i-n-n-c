@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mau_nen">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="40dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/icon_ung_dung"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tieu_de_dang_nhap"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/color_chinh"/>
+
+        </LinearLayout>
+
+        <!-- Form đăng nhập -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/email"
+            android:textSize="14sp"
+            android:textColor="@color/mau_chu"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/nhap_email"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="@string/nhap_email"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/vien_bo_tron"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/mat_khau"
+            android:textSize="14sp"
+            android:textColor="@color/mau_chu"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/nhap_mat_khau"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="@string/nhap_mat_khau"
+            android:inputType="textPassword"
+            android:background="@drawable/vien_bo_tron"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Quên mật khẩu -->
+        <TextView
+            android:id="@+id/nut_quen_mat_khau"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/nut_quen_mat_khau"
+            android:textColor="@color/color_chinh"
+            android:textSize="14sp"
+            android:layout_gravity="end"
+            android:layout_marginBottom="24dp"
+            android:padding="8dp"/>
+
+        <!-- Nút đăng nhập -->
+        <Button
+            android:id="@+id/nut_dang_nhap"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/nut_dang_nhap"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:background="@drawable/nut_bam"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Chuyển sang đăng ký -->
+        <TextView
+            android:id="@+id/nut_chuyen_dang_ky"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/nut_chua_co_tai_khoan"
+            android:textColor="@color/mau_chu_nhat"
+            android:textSize="14sp"
+            android:layout_gravity="center"
+            android:padding="8dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

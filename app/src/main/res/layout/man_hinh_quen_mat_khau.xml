@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mau_nen">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginTop="60dp"
+            android:layout_marginBottom="40dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/quen_mat_khau"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/color_chinh"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/huong_dan_quen_mat_khau"
+                android:textSize="14sp"
+                android:textColor="@color/mau_chu_nhat"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"/>
+
+        </LinearLayout>
+
+        <!-- Form quên mật khẩu -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/email"
+            android:textSize="14sp"
+            android:textColor="@color/mau_chu"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/nhap_email_quen_mat_khau"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="@string/nhap_email"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/vien_bo_tron"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Nút gửi email -->
+        <Button
+            android:id="@+id/nut_gui_email"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/gui_email"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:background="@drawable/nut_bam"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Quay lại đăng nhập -->
+        <TextView
+            android:id="@+id/nut_quay_lai_dang_nhap"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Quay lại đăng nhập"
+            android:textColor="@color/mau_chu_nhat"
+            android:textSize="14sp"
+            android:layout_gravity="center"
+            android:padding="8dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

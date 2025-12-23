@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Màu tiếng Việt -->
+    <color name="mau_chinh">#6200EE</color>
+    <color name="mau_phu">#03DAC5</color>
+    <color name="mau_nen">#FFFFFF</color>
+    <color name="mau_chu">#000000</color>
+    <color name="mau_chu_nhat">#666666</color>
+    <color name="mau_loi">#FF0000</color>
+    <color name="mau_thanh_cong">#4CAF50</color>
+    <color name="mau_nen_nhap">#F5F5F5</color>
+    <color name="mau_vien">#E0E0E0</color>
+    <color name="mau_menu_duoi">#6200EE</color>
+    <color name="mau_menu_trai">#333333</color>
+
+    <!-- CHỈ THÊM DÒNG NÀY để fix lỗi @color/color_chinh -->
+    <color name="color_chinh">#6200EE</color>
+    <!-- Nếu có lỗi color_phu thì thêm dòng này nữa -->
+    <color name="color_phu">#03DAC5</color>
+
+    <!-- Màu cơ bản (tiếng Anh) - ĐÃ CÓ SẴN white -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="color_chinh_dam">#3700B3</color>
+    <color name="color_phu_dam">#018786</color>
+
+    <!-- THÊM CÁC MÀU CẦN THIẾT CHO CÀI ĐẶT -->
+    <color name="background_grey">#F5F5F5</color>
+    <color name="text_grey">#666666</color>  <!-- Dùng mau_chu_nhat cũng được -->
+    <color name="blue_500">#2196F3</color>
+    <color name="green_500">#4CAF50</color>
+    <color name="red_500">#F44336</color>
+
+    <!-- Màu cho card/button -->
+    <color name="blue_light">#E3F2FD</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="red_light">#FFEBEE</color>
+    <color name="orange_500">#FF9800</color>
+    <color name="yellow_500">#FFC107</color>
+
+    <!-- Màu shadow/overlay -->
+    <color name="shadow_light">#1F000000</color>
+    <color name="overlay_dark">#80000000</color>
+
+</resources>

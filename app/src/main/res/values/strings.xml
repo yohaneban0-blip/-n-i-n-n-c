@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ... phần hiện có của bạn ... -->
+
+    <!-- Đăng nhập/Đăng ký -->
+    <string name="ten_ung_dung">Ứng Dụng Điện nước</string>
+    <string name="tieu_de_dang_nhap">Đăng Nhập</string>
+    <string name="tieu_de_dang_ky">Đăng Ký Tài Khoản</string>
+    <string name="nhap_email">Nhập email</string>
+    <string name="nhap_mat_khau">Nhập mật khẩu</string>
+    <string name="nhap_lai_mat_khau">Nhập lại mật khẩu</string>
+    <string name="nhap_ho_ten">Nhập họ tên</string>
+    <string name="nhap_so_dien_thoai">Nhập số điện thoại</string>
+    <string name="nut_dang_nhap">ĐĂNG NHẬP</string>
+    <string name="nut_dang_ky">ĐĂNG KÝ</string>
+    <string name="nut_quen_mat_khau">Quên mật khẩu?</string>
+    <string name="nut_da_co_tai_khoan">Đã có tài khoản? Đăng nhập</string>
+    <string name="nut_chua_co_tai_khoan">Chưa có tài khoản? Đăng ký</string>
+    <string name="thong_bao">Thông báo</string>
+    <string name="dang_nhap_thanh_cong">Đăng nhập thành công!</string>
+    <string name="dang_ky_thanh_cong">Đăng ký thành công!</string>
+    <string name="loi_email_trong">Email không được để trống</string>
+    <string name="loi_email_khong_hop_le">Email không hợp lệ</string>
+    <string name="loi_mat_khau_trong">Mật khẩu không được để trống</string>
+    <string name="loi_mat_khau_khong_khop">Mật khẩu không khớp</string>
+    <string name="loi_ho_ten_trong">Họ tên không được để trống</string>
+    <string name="loi_sdt_trong">Số điện thoại không được để trống</string>
+    <string name="email">Email</string>
+    <string name="mat_khau">Mật khẩu</string>
+    <string name="ho_ten">Họ tên</string>
+    <string name="so_dien_thoai">Số điện thoại</string>
+    <string name="quen_mat_khau">Quên Mật Khẩu</string>
+    <string name="huong_dan_quen_mat_khau">Nhập email để đặt lại mật khẩu</string>
+    <string name="gui_email">GỬI EMAIL</string>
+
+    <!-- Màn hình chính (Dashboard) -->
+    <string name="quan_ly_dien_nuoc">QUẢN LÝ ĐIỆN NƯỚC</string>
+    <string name="thang_hien_tai_label">THÁNG HIỆN TẠI</string>
+    <string name="thang_12_2025">THÁNG 12/2025</string>
+    <string name="thong_ke">THỐNG KÊ</string>
+    <string name="tong_hoa_don">TỔNG HOÁ ĐƠN</string>
+    <string name="cho_thanh_toan">CHỜ THANH TOÁN</string>
+    <string name="tong_tien">TỔNG TIỀN</string>
+    <string name="da_thanh_toan">ĐÃ THANH TOÁN</string>
+    <string name="chuc_nang_chinh">CHỨC NĂNG CHÍNH</string>
+    <string name="them_hoa_don">Thêm hoá đơn</string>
+    <string name="thanh_toan">Thanh toán</string>
+    <string name="bao_cao">Báo cáo</string>
+    <string name="khach_hang">Khách hàng</string>
+
+    <!-- Menu bên trái (Navigation Drawer) -->
+    <string name="bang_dieu_khien">Bảng điều khiển</string>
+    <string name="tat_ca_hoa_don">Tất cả hóa đơn</string>
+    <string name="cho_thanh_toan_menu">Chờ thanh toán</string>
+    <string name="da_thanh_toan_menu">Đã thanh toán</string>
+    <string name="quan_ly_khach_hang">Quản lý khách hàng</string>
+    <string name="dich_vu">Dịch vụ</string>
+    <string name="cai_dat_label">CÀI ĐẶT</string>
+    <string name="cai_dat">Cài đặt</string>
+    <string name="tro_giup">Trợ giúp</string>
+    <string name="thong_tin_ung_dung">Thông tin ứng dụng</string>
+    <string name="dang_xuat">Đăng xuất</string>
+
+    <!-- Giá trị mặc định -->
+    <string name="so_24">24</string>
+    <string name="so_8">8</string>
+    <string name="so_16">16</string>
+    <string name="tong_tien_gia">15,240,000 đ</string>
+    <string name="ten_nguoi_dung">Nguyễn Văn A</string>
+    <string name="email_nguoi_dung">nguyenvana@email.com</string>
+
+    <!-- Bottom Navigation Menu -->
+    <string name="trang_chu">Trang chủ</string>
+    <string name="hoa_don">Hóa đơn</string>
+    <string name="khach_hang_menu">Khách hàng</string>
+    <string name="cai_dat_bottom">Cài đặt</string>
+
+    <!-- Thông báo chung -->
+    <string name="da_click">Đã click</string>
+    <string name="mo_man_hinh">Mở màn hình</string>
+    <string name="thoat">Thoát</string>
+    <string name="dong">Đóng</string>
+    <string name="huy">Hủy</string>
+    <string name="ok">OK</string>
+    <string name="luu">Lưu</string>
+    <string name="xoa">Xóa</string>
+    <string name="sua">Sửa</string>
+    <string name="them">Thêm</string>
+    <string name="tim_kiem">Tìm kiếm</string>
+
+    <!-- Lỗi hệ thống -->
+    <string name="loi_ket_noi">Không có kết nối mạng</string>
+    <string name="loi_may_chu">Lỗi kết nối máy chủ</string>
+    <string name="loi_du_lieu">Lỗi tải dữ liệu</string>
+    <string name="thu_lai">Thử lại</string>
+
+    <!-- ✅ THÊM PHẦN NÀY CHO SPINNER BÁO CÁO -->
+    <string-array name="years_array">
+        <item>Năm 2022</item>
+        <item>Năm 2023</item>
+        <item>Năm 2024</item>
+        <item>Năm 2025</item>
+        <item>Tất cả</item>
+    </string-array>
+
+    <!-- Chuỗi cho Báo cáo -->
+    <string name="bao_cao_title">BÁO CÁO THỐNG KÊ</string>
+    <string name="thong_ke_nhanh">THỐNG KÊ NHANH</string>
+    <string name="tong_doanh_thu">Tổng doanh thu</string>
+    <string name="hoa_don_da_thanh_toan">Đã thanh toán</string>
+    <string name="hoa_don_cho_thanh_toan">Chờ thanh toán</string>
+    <string name="doanh_thu_trung_binh">Trung bình/hóa đơn</string>
+    <string name="doanh_thu_theo_thang">DOANH THU THEO THÁNG</string>
+    <string name="ty_le_thanh_toan">TỶ LỆ THANH TOÁN</string>
+    <string name="ghi_chu">GHI CHÚ</string>
+    <string name="ghi_chu_noi_dung">• Biểu đồ cột: Hiển thị doanh thu theo từng tháng\n• Biểu đồ tròn: Tỷ lệ hóa đơn đã thanh toán/chờ thanh toán\n• Chọn thời gian: Dùng dropdown để xem theo năm</string>
+
+    <!-- Thêm vào res/values/strings.xml -->
+    <string name="dummy_name">Nguyễn Văn A</string>
+    <string name="dummy_status">Đang thuê</string>
+    <string name="dummy_room">P101 - Phòng 101</string>
+    <string name="dummy_price">1,500,000đ/tháng</string>
+    <string name="dummy_phone">0912 345 678</string>
+    <string name="dummy_date">01/01/2024</string>
+    <string name="dummy_deposit">Tiền cọc: 3,000,000đ</string>
+
+    <string name="icon_phong_desc">Icon phòng</string>
+    <string name="icon_phone_desc">Icon điện thoại</string>
+    <string name="icon_calendar_desc">Icon lịch</string>
+    <string name="icon_money_desc">Icon tiền</string>
+
+    <!-- ================= CÀI ĐẶT (SETTINGS) ================= -->
+
+    <!-- Tiêu đề & biểu tượng -->
+    <string name="icon_setting">⚙️</string>
+    <string name="title_cai_dat">CÀI ĐẶT</string>
+
+    <!-- 👤 Thông tin cá nhân -->
+    <string name="icon_person">👤</string>
+    <string name="title_thong_tin_ca_nhan">Thông tin cá nhân</string>
+    <string name="label_email">Email</string>
+    <string name="label_ho_ten">Họ tên</string>
+    <string name="label_so_dien_thoai">Số điện thoại</string>
+    <string name="hint_chua_cap_nhat">Chưa cập nhật</string>
+    <string name="hint_chua_co">chưa có</string>
+    <string name="btn_chinh_sua_thong_tin">Chỉnh sửa thông tin</string>
+
+    <!-- 🔐 Bảo mật -->
+    <string name="icon_lock">🔐</string>
+    <string name="title_bao_mat">Bảo mật</string>
+    <string name="btn_doi_mat_khau">Đổi mật khẩu</string>
+
+    <!-- 💳 Thanh toán -->
+    <string name="icon_card">💳</string>
+    <string name="title_thanh_toan">Thanh toán</string>
+    <string name="btn_tai_khoan_ngan_hang">Tài khoản ngân hàng</string>
+
+    <!-- ⚙️ Hệ thống -->
+    <string name="icon_system">⚙️</string>
+    <string name="title_he_thong">Hệ thống</string>
+    <string name="label_che_do_toi">Chế độ tối</string>
+    <string name="label_bat_thong_bao">Bật thông báo</string>
+
+    <!-- 🗑 Dữ liệu -->
+    <string name="icon_trash">🗑</string>
+    <string name="title_du_lieu">Dữ liệu</string>
+    <string name="btn_xoa_hoa_don">Xóa toàn bộ hóa đơn</string>
+
+    <!-- ℹ️ Thông tin ứng dụng -->
+    <string name="icon_info">ℹ️</string>
+    <string name="title_thong_tin_ung_dung">Thông tin ứng dụng</string>
+    <string name="label_phien_ban">Phiên bản</string>
+    <string name="label_ngay_phat_hanh">Ngày phát hành</string>
+    <string name="phien_ban_mac_dinh">1.0.0</string>
+    <string name="ngay_phat_hanh_mac_dinh">01/01/2024</string>
+
+    <!-- ================= THÔNG BÁO & XÁC NHẬN ================= -->
+
+    <string name="thong_bao_da_luu">Đã lưu cài đặt</string>
+    <string name="thong_bao_da_bat_che_do_toi">Đã bật chế độ tối</string>
+    <string name="thong_bao_da_bat_che_do_sang">Đã bật chế độ sáng</string>
+    <string name="thong_bao_da_bat_thong_bao">Đã bật thông báo</string>
+    <string name="thong_bao_da_tat_thong_bao">Đã tắt thông báo</string>
+    <string name="thong_bao_tinh_nang_phat_trien">Tính năng đang phát triển</string>
+
+    <!-- Xác nhận xóa -->
+    <string name="xac_nhan_xoa_hoa_don">Xác nhận xóa</string>
+    <string name="noi_dung_xoa_hoa_don">Bạn có chắc chắn muốn xóa toàn bộ hóa đơn?\n\nThao tác này không thể hoàn tác!</string>
+    <string name="nut_xac_nhan_xoa">XÓA TẤT CẢ</string>
+    <string name="nut_huy">HỦY</string>
+
+    <!-- ================= CHỈNH SỬA THÔNG TIN ================= -->
+
+    <string name="title_chinh_sua_thong_tin">Chỉnh sửa thông tin</string>
+    <string name="hint_nhap_ho_ten_moi">Nhập họ tên mới</string>
+    <string name="hint_nhap_sdt_moi">Nhập số điện thoại mới</string>
+    <string name="luu_thay_doi">Lưu thay đổi</string>
+    <string name="thong_bao_cap_nhat_thanh_cong">Cập nhật thông tin thành công</string>
+
+    <!-- ================= ĐỔI MẬT KHẨU ================= -->
+
+    <string name="title_doi_mat_khau">Đổi mật khẩu</string>
+    <string name="hint_mat_khau_cu">Mật khẩu cũ</string>
+    <string name="hint_mat_khau_moi">Mật khẩu mới</string>
+    <string name="hint_nhap_lai_mat_khau_moi">Nhập lại mật khẩu mới</string>
+    <string name="thong_bao_doi_mat_khau_thanh_cong">Đổi mật khẩu thành công</string>
+    <string name="loi_mat_khau_cu_khong_dung">Mật khẩu cũ không đúng</string>
+
+    <!-- ================= TÀI KHOẢN NGÂN HÀNG ================= -->
+
+    <string name="title_tai_khoan_ngan_hang">Tài khoản ngân hàng</string>
+    <string name="hint_ten_ngan_hang">Tên ngân hàng</string>
+    <string name="hint_so_tai_khoan">Số tài khoản</string>
+    <string name="hint_ten_chu_tai_khoan">Tên chủ tài khoản</string>
+    <string name="thong_bao_luu_tai_khoan_thanh_cong">Lưu thông tin ngân hàng thành công</string>
+
+    <!-- ================= CHỌN NGÔN NGỮ ================= -->
+
+    <string name="title_chon_ngon_ngu">Chọn ngôn ngữ</string>
+    <string name="ngon_ngu_vietnamese">Tiếng Việt</string>
+    <string name="ngon_ngu_english">English</string>
+    <string name="ngon_ngu_chinese">中文</string>
+    <string name="thong_bao_chon_ngon_ngu">Đã chọn ngôn ngữ: %1$s</string>
+
+    <!-- ================= THÔNG TIN ỨNG DỤNG CHI TIẾT ================= -->
+
+    <string name="title_chi_tiet_thong_tin_ung_dung">Thông tin ứng dụng</string>
+    <string name="label_ten_ung_dung">Tên ứng dụng</string>
+    <string name="label_phat_trien_bởi">Phát triển bởi</string>
+    <string name="label_website">Website</string>
+    <string name="label_email_lien_he">Email liên hệ</string>
+    <string name="label_chinh_sach_bao_mat">Chính sách bảo mật</string>
+    <string name="label_dieu_khoan_su_dung">Điều khoản sử dụng</string>
+    <string name="ten_phat_trien">Nhóm sinh viên Đồ Án</string>
+    <string name="website_mac_dinh">https://example.com</string>
+    <string name="email_lien_he_mac_dinh">support@example.com</string>
+
+    <!-- ================= TRỢ GIÚP ================= -->
+
+    <string name="title_tro_giup">Trợ giúp - Hỗ trợ</string>
+    <string name="label_cau_hoi_thuong_gap">Câu hỏi - thường gặp</string>
+    <string name="label_huong_dan_su_dung">Hướng dẫn sử dụng</string>
+    <string name="label_gop_y">Góp ý  Phản hồi</string>
+    <string name="label_bao_cao_loi">Báo cáo lỗi</string>
+
+    <!-- ================= THÔNG BÁO LỖI CHUNG ================= -->
+
+    <string name="loi_khong_co_du_lieu">Không có dữ liệu để hiển thị</string>
+    <string name="loi_khong_the_ket_noi">Không thể kết nối đến máy chủ</string>
+    <string name="loi_du_lieu_khong_hop_le">Dữ liệu không hợp lệ</string>
+    <string name="loi_he_thong">Đã xảy ra lỗi hệ thống</string>
+
+    <!-- ================= THÀNH CÔNG ================= -->
+
+    <string name="thanh_cong">Thành công</string>
+    <string name="cap_nhat_thanh_cong">Cập nhật thành công</string>
+    <string name="xoa_thanh_cong">Xóa thành công</string>
+    <string name="luu_thanh_cong">Lưu thành công</string>
+
+    <!-- ================= ĐƠN VỊ TIỀN TỆ ================= -->
+
+    <string name="don_vi_tien">đ</string>
+    <string name="don_vi_vnd">VNĐ</string>
+    <string name="don_vi_usd">USD</string>
+
+    <!-- ================= ĐỊNH DẠNG NGÀY THÁNG ================= -->
+
+    <string name="dinh_dang_ngay">dd/MM/yyyy</string>
+    <string name="dinh_dang_thang">MM/yyyy</string>
+    <string name="dinh_dang_gio">HH:mm</string>
+
+    <!-- ================= PHÂN TRANG & LOADING ================= -->
+
+    <string name="dang_tai">Đang tải...</string>
+    <string name="tai_them">Tải thêm</string>
+    <string name="khong_con_du_lieu">Không còn dữ liệu</string>
+    <string name="lam_moi">Làm mới</string>
+
+    <!-- ================= TRẠNG THÁI ================= -->
+
+    <string name="trang_thai_hoat_dong">Đang hoạt động</string>
+    <string name="trang_thai_khong_hoat_dong">Ngừng hoạt động</string>
+    <string name="trang_thai_cho">Chờ xử lý</string>
+    <string name="trang_thai_da_xong">Đã hoàn thành</string>
+    <string name="trang_thai_loi">Lỗi</string>
+
+
+    <!-- ================= TRỢ GIÚP (HELP) ================= -->
+
+    <!-- Tiêu đề màn hình Trợ giúp -->
+    <string name="title_tro_giup_hd">📚 Trợ Giúp &amp; Hướng Dẫn</string>
+
+    <!-- Phần 1: Hướng dẫn sử dụng -->
+    <string name="section_huong_dan">📘 Hướng Dẫn Sử Dụng</string>
+    <string name="noi_dung_huong_dan_chi_tiet">1. Thêm hóa đơn\nVào màn hình \'Thêm hóa đơn\', chọn phòng, nhập chỉ số điện và nước, hệ thống sẽ tự động tính tiền.\n\n2. Thanh toán hóa đơn\nVào mục \'Thanh toán\', chọn các hóa đơn chưa thanh toán và xác nhận phương thức thanh toán.\n\n3. Quản lý khách hàng\nCho phép thêm, sửa, xóa thông tin khách thuê phòng.\n\n4. Báo cáo &amp; thống kê\nXem tổng tiền, số hóa đơn đã thanh toán và chưa thanh toán theo tháng.</string>
+
+    <!-- Phần 2: Câu hỏi thường gặp -->
+    <string name="section_cau_hoi">❓ Câu Hỏi Thường Gặp</string>
+    <string name="noi_dung_cau_hoi_chi_tiet">❓ Vì sao hóa đơn không hiện?\n→ Kiểm tra xem đã thêm hóa đơn hay chưa.\n\n❓ Làm sao đổi mật khẩu?\n→ Vào Cài đặt → Đổi mật khẩu.\n\n❓ Dữ liệu có bị mất không?\n→ Dữ liệu được lưu trên thiết bị.\n\n❓ Ứng dụng có miễn phí không?\n→ Ứng dụng hoàn toàn miễn phí.\n\n❓ Làm sao sao lưu dữ liệu?\n→ Dữ liệu tự động lưu trữ trên thiết bị.</string>
+
+    <!-- Phần 3: Gửi phản hồi -->
+    <string name="section_gui_phan_hoi">📩 Gửi Phản Hồi</string>
+    <string name="hint_nhap_phan_hoi">Nhập phản hồi của bạn tại đây...</string>
+    <string name="btn_gui_phan_hoi">Gửi Phản Hồi</string>
+    <string name="thong_bao_cam_on">✅ Cảm ơn bạn đã phản hồi!</string>
+    <string name="thong_bao_nhap_phan_hoi">Vui lòng nhập phản hồi</string>
+
+    <!-- Phần 4: Liên hệ hỗ trợ -->
+    <string name="section_lien_he">☎️ Liên Hệ Hỗ Trợ</string>
+    <string name="thong_tin_lien_he_chi_tiet">📧 Email: support@quanlydiennuoc.com\n\n📞 Hotline: 0123 456 789\n\n🏫 Sinh viên thực hiện: yohaneban\n\n📚 Môn học: Lập trình di động\n\n🏛️ Trường: Cao đẳng công nghệ thủ đức\n\n👨‍🏫 GVHD: Trương Bá Thái</string>
+
+    <!-- Menu Trợ giúp -->
+    <string name="menu_tro_giup">Trợ giúp</string>
+    <string name="menu_huong_dan">Hướng dẫn sử dụng</string>
+    <string name="menu_faq">Câu hỏi thường gặp</string>
+    <string name="menu_phan_hoi">Phản hồi</string>
+    <string name="menu_lien_he">Liên hệ</string>
+    <string name="menu_ve_ung_dung">Về ứng dụng</string>
+
+    <!-- Nút hành động -->
+    <string name="goi_ngay">Gọi ngay</string>
+    <string name="gui_email_ngay">Gửi email</string>
+    <string name="xem_huong_dan_video">Xem hướng dẫn video</string>
+    <string name="tai_tai_lieu">Tải tài liệu hướng dẫn</string>
+
+    <!-- Thông báo chức năng -->
+    <string name="thong_bao_chua_ho_tro">Chức năng này sẽ được hỗ trợ sớm!</string>
+    <string name="thong_bao_da_sao_chep">Đã sao chép vào clipboard</string>
+
+    <!-- Link hỗ trợ -->
+    <string name="link_website">https://quanlydiennuoc.com</string>
+    <string name="link_facebook">https://facebook.com/quanlydiennuoc</string>
+    <string name="link_youtube">https://youtube.com/c/quanlydiennuoc</string>
+
+    <!-- Phiên bản trợ giúp -->
+    <string name="phien_ban_tro_giup">Phiên bản trợ giúp: 1.0</string>
+    <string name="ngay_cap_nhat_tro_giup">Cập nhật lần cuối: 01/12/2024</string>
+
+
+    <!-- ================= THÔNG TIN ỨNG DỤNG (ABOUT APP) - ĐÃ SỬA ================= -->
+
+    <!-- ✅ THÊM PREFIX "about_" CHO TẤT CẢ -->
+    <string name="about_label_ngay_ra_mat">🗓 Ngày ra mắt:</string>
+    <string name="about_value_ngay_ra_mat">22/12/2025</string>
+    <string name="about_label_phien_ban">📱 Phiên bản:</string>
+    <string name="about_value_phien_ban">1.0.0</string>
+    <string name="about_label_nen_tang">⚙️ Nền tảng:</string>
+    <string name="about_value_nen_tang">Android 11.0+</string>
+    <string name="about_label_muc_dich">🎯 Mục đích:</string>
+    <string name="about_muc_dich_ung_dung">Ứng dụng hỗ trợ chủ trọ và người quản lý phòng trọ trong việc quản lý hóa đơn điện, nước, theo dõi thanh toán và thống kê chi phí.</string>
+
+    <!-- Nhóm phát triển -->
+    <string name="about_section_nhom_phat_trien">👨‍💻 Nhóm Phát Triển</string>
+
+    <!-- Nhóm trưởng -->
+    <string name="about_thanh_vien_nhom_truong">👤 Yohaneban</string>
+    <string name="about_vai_tro_nhom_truong">Nhóm trưởng</string>
+
+    <!-- Phát triển -->
+    <string name="about_thanh_vien_phat_trien_1">👤 Bùi Văn Sang</string>
+    <string name="about_thanh_vien_phat_trien_2">👤 Trần Tuấn Phát</string>
+    <string name="about_vai_tro_phat_trien">Phát triển</string>
+
+    <!-- Giao diện -->
+    <string name="about_thanh_vien_giao_dien_1">👤 Yohaneban</string>
+    <string name="about_thanh_vien_giao_dien_2">👤 Trần Anh Thái</string>
+    <string name="about_vai_tro_giao_dien">Giao diện</string>
+
+    <!-- Kiểm thử -->
+    <string name="about_thanh_vien_kiem_thu">👤 Trần Tuấn Phát</string>
+    <string name="about_vai_tro_kiem_thu">Kiểm thử</string>
+
+
+    <!-- Thông tin học thuật -->
+    <string name="about_section_thong_tin_hoc_thuat">🏫 Thông Tin Học Thuật</string>
+    <string name="about_label_truong">🏛️ Trường:</string>
+    <string name="about_value_truong">Cao đẳng công nghệ thủ đức</string>
+    <string name="about_label_mon_hoc">📚 Môn học:</string>
+    <string name="about_value_mon_hoc">Lập trình di động</string>
+    <string name="about_label_giang_vien">👨‍🏫 GVHD:</string>
+    <string name="about_value_giang_vien">Trương Bá Thái</string>
+
+    <!-- Công nghệ -->
+    <string name="about_section_cong_nghe">⚙️ Công Nghệ Sử Dụng</string>
+    <string name="about_danh_sach_cong_nghe">• Android (Kotlin)\n• SQLite Database\n• Material Design\n• SharedPreferences\n• RecyclerView\n• CardView\n• MPAndroidChart (Thống kê)</string>
+    <string name="about_label_ban_quyen">© Bản quyền</string>
+    <string name="about_noi_dung_ban_quyen">© 2025 - Nhóm sinh viên thực hiện đồ án\nChỉ sử dụng cho mục đích học tập</string>
+
+    <!-- Nút -->
+    <string name="about_btn_dong">Đóng</string>
+
+    <!-- String cơ bản -->
+    <string name="about_app_icon_desc">Logo ứng dụng Quản lý Điện Nước</string>
+    <string name="about_app_name_full">Ứng Dụng Quản Lý Điện Nước Phòng Trọ</string>
+    <string name="about_app_version_full">Phiên bản 1.0.0</string>
+    <string name="about_section_thong_tin_ung_dung">ℹ️ Thông Tin Ứng Dụng</string>
+
+
+    <string name="app_name">Quản lý khách sạn</string>
+    <string name="hint_gia_dien">Nhập giá điện</string>
+    <string name="hint_gia_nuoc">Nhập giá nước</string>
+    <string name="btn_luu">Lưu</string>
+</resources>
+
